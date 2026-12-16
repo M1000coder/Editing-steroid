@@ -1,0 +1,46 @@
+{
+  "total_s": 15.64,
+  "wpm": 165.0,
+  "scenes": [
+    {
+      "scene": 1,
+      "start_s": 0.0,
+      "end_s": 4.36,
+      "words": 12,
+      "voice": "Your phone is stealing your sleep, and the proof is on screen.",
+      "visual": "ONE idea, readable in 1s",
+      "caption_keywords": [],
+      "sfx": "only on element entry"
+    },
+    {
+      "scene": 2,
+      "start_s": 4.36,
+      "end_s": 7.64,
+      "words": 9,
+      "voice": "Blue light delays melatonin by up to ninety minutes.",
+      "visual": "ONE idea, readable in 1s",
+      "caption_keywords": [],
+      "sfx": "only on element entry"
+    },
+    {
+      "scene": 3,
+      "start_s": 7.64,
+      "end_s": 12.0,
+      "words": 12,
+      "voice": "Here is the fix: night mode at sunset, phone outside the bedroom.",
+      "visual": "ONE idea, readable in 1s",
+      "caption_keywords": [],
+      "sfx": "only on element entry"
+    },
+    {
+      "scene": 4,
+      "start_s": 12.0,
+      "end_s": 15.64,
+      "words": 10,
+      "voice": "Try it tonight and tell me tomorrow how you feel.",
+      "visual": "ONE idea, readable in 1s",
+      "caption_keywords": [],
+      "sfx": "only on element entry"
+    }
+  ]
+}
