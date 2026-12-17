@@ -2,6 +2,12 @@
 
 **One file. Any AI. Pro video editing in 3 clicks — 100% free.**
 
+![Editing Steroid — 9:16 video timeline with word-by-word captions, SFX markers and a QC READY badge](assets/hero.svg)
+
+**Problem:** Pro short-form editing usually means paid tools, and a plain AI edit skips the hook, caption timing and final checks.
+**Result:** A free skill, playbooks and local code that enforce a hook in frame 1, word-by-word captions, SFX on the exact frame, and a QC gate before delivery.
+**Try it:** Give [`skill/SKILL.md`](skill/SKILL.md) to your AI, paste the TAC prompt from [`prompts/TAC_PROMPT.txt`](prompts/TAC_PROMPT.txt), then describe your video.
+
 Give this pack to Claude, ChatGPT, Gemini, Muse, DeepSeek, Grok,
 Copilot, Mistral, Qwen, Perplexity or a local model, and it edits
 like a short-form pro: hook + proof in frame 1, word-synced captions,
