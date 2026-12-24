@@ -3,7 +3,7 @@
 
 Standard library only. FFmpeg/ffprobe installed separately
 (https://ffmpeg.org). No network, no telemetry, no voice cloning,
-no watermark. MIT licensed; see ../LICENSE.
+no watermark. See ../LICENSE.
 
 One click:  python3 editsteroid.py auto input.mp4 final.mp4 --srt subs.srt
 """
